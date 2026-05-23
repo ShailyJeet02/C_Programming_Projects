@@ -23,3 +23,5 @@ Conditional Statements and Loops
 # 📖 Overview
 
 These projects serve as a foundation for beginners to understand core programming principles and build confidence in C. The repository reflects a practical approach to learning by implementing small-scale applications that demonstrate real-world logic in a simple and structured manner.
+
+## ⭐ If you find these projects helpful, feel free to explore and improve them!
