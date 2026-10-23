@@ -9,3 +9,34 @@ This repository is especially useful for students, beginners, and anyone prepari
 All projects are written in a simple and understandable manner, making it easy for users to follow along and modify the code as needed. This collection not only enhances coding skills but also helps in developing a strong foundation in programming concepts.
 
 Overall, this repository serves as a complete learning resource for mastering C programming through consistent practice and real-world problem-solving.
+
+
+## 💻 Run C Programs Online
+
+You can run and test all the C programs in this repository using **OnlineGDB**, a free online compiler and debugger that supports C and many other programming languages.
+
+🔗 **[Open OnlineGDB](https://www.onlinegdb.com/)**
+
+### ▶️ How to Run the C Programs
+
+Follow these simple steps to run any C program:
+
+1. **Open OnlineGDB**  
+   Click on the link above to open the OnlineGDB website.
+
+2. **Select the Language**  
+   From the language selection menu, choose **C**.
+
+3. **Paste the Code**  
+   Copy any C program from this repository and paste it into the OnlineGDB code editor.
+
+4. **Click on Run**  
+   Click the **Run** button to compile and execute the program.
+
+5. **Provide Input**  
+   If the program requires user input, enter the required values in the **Input/Console section** provided below the code editor.
+
+6. **Check the Output**  
+   After running the program, the **output will be displayed in the console/output section** below the editor.
+
+> 💡 **Tip:** OnlineGDB allows you to compile, run, and test C programs directly in your browser, so you don't need to install a C compiler on your computer.
